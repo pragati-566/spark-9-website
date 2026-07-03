@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPARK-9 Studio & Technology — Turn Ideas Into Digital Experiences</title>
+    <meta name="description" content="SPARK-9 creates powerful digital identities, websites and technology experiences for brands that want to stand apart. Award-winning creative studio.">
+    <meta property="og:title" content="SPARK-9 Studio & Technology">
+    <meta property="og:description" content="Turn ideas into digital experiences. Premium creative studio for brands that demand excellence.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#050505">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ==================== CINEMATIC INTRO ==================== -->
+    <div id="intro-screen" class="intro-screen">
+        <canvas id="intro-canvas"></canvas>
+
+        <!-- Logo reveal -->
+        <div id="intro-logo" class="intro-logo">
+            <div class="logo-spark-symbol">
+                <img src="assets/spark logo clean.png" alt="SPARK-9 Logo" class="logo-img" />
+            </div>
+            <div class="logo-text-group">
+                <span class="logo-name">SPARK-9</span>
+                <span class="logo-tagline">STUDIO & TECHNOLOGY</span>
+            </div>
+        </div>
+
+        <!-- ENTER SPARK Button -->
+        <button id="enter-spark-btn" class="enter-spark-btn">
+            <span class="btn-text">ENTER SPARK-9</span>
+            <span class="btn-glow"></span>
+            <span class="btn-border-anim"></span>
+            <!-- Spark particles on hover (generated via JS) -->
+            <div class="btn-sparks" id="btn-sparks"></div>
+        </button>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div id="main-content" class="main-content">
+
+        <!-- Background atmospheric elements -->
+        <div class="bg-atmosphere">
+            <div class="bg-line bg-line-1"></div>
+            <div class="bg-line bg-line-2"></div>
+            <div class="bg-line bg-line-3"></div>
+            <div class="bg-glow bg-glow-1"></div>
+            <div class="bg-glow bg-glow-2"></div>
+        </div>
+
+        <!-- Navigation -->
+        <nav id="main-nav" class="main-nav">
+            <div class="nav-logo">
+                <img src="assets/spark logo clean.png" alt="SPARK-9 Logo" class="nav-logo-img" />
+                <span class="nav-brand">SPARK-9</span>
+            </div>
+            <div class="nav-links">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="https://wa.me/919685444556?text=Hi%20Spark-9%20Studios%20%26%20Technology,%20I'm%20interested%20in%20your%20services." target="_blank" rel="noopener noreferrer" class="nav-link nav-link-cta">Contact</a>
+            </div>
+        </nav>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-left" data-reveal>
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        <span class="eyebrow-text">CREATIVE STUDIO & TECHNOLOGY</span>
+                    </div>
+                    <h1 class="hero-headline">
+                        <span class="headline-line" data-delay="0">WE CREATE DIGITAL</span>
+                        <span class="headline-line" data-delay="1">EXPERIENCES THAT</span>
+                        <span class="headline-line headline-accent" data-delay="2">IGNITE BRANDS</span>
+                    </h1>
+                    <p class="hero-description">
+                        SPARK-9 blends design, technology and creativity to build 
+                        powerful digital identities.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#work" class="btn-primary" id="btn-explore">
+                            <span>Explore SPARK-9</span>
+                            <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#work" class="btn-secondary" id="btn-visit">
+                            <span>View Our Work</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <canvas id="hero-canvas"></canvas>
+                    <div class="hero-canvas-glow"></div>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator" data-reveal>
+                <div class="scroll-line"></div>
+                <span class="scroll-text">SCROLL</span>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES SECTION ===== -->
+        <section id="services" class="services-section">
+            <div class="services-bg-watermark">WHAT WE DO</div>
+            <div class="section-container">
+                <!-- Header matching reference -->
+                <div class="services-header" data-reveal>
+                    <div class="services-eyebrow">
+                        <span class="star-spark">✦</span> OUR SERVICES <span class="star-spark">✦</span>
+                    </div>
+                    <h2 class="services-title">
+                        Creative Solutions<br>
+                        <span>that <em class="spark-accent">Spark</em> Your Brand</span>
+                    </h2>
+                    <p class="services-subtitle">
+                        From ideas to impact – we design, develop and deliver digital solutions that grow your business.
+                    </p>
+                </div>
+
+                <!-- 8-Card Grid (4x2) -->
+                <div class="services-grid">
+                    <!-- 01 -->
+                    <article class="service-card" data-reveal data-delay="0">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">01</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <defs>
+                                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#F5C842"/><stop offset="100%" stop-color="#D4A853"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Pen tool / vector icon -->
+                                <path d="M32 10 L44 34 L32 46 L20 34 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M32 20 L32 46" stroke="url(#goldGrad)" stroke-width="2"/>
+                                <rect x="28" y="46" width="8" height="8" rx="1" fill="url(#goldGrad)"/>
+                                <circle cx="16" cy="22" r="3" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                <circle cx="48" cy="22" r="3" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                <line x1="19" y1="22" x2="25" y2="22" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="2 2"/>
+                                <line x1="39" y1="22" x2="45" y2="22" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="2 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">BRANDING &<br>LOGO DESIGN</h3>
+                        <p class="card-desc">We craft unique identities that make your brand unforgettable.</p>
+                    </article>
+
+                    <!-- 02 -->
+                    <article class="service-card" data-reveal data-delay="1">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">02</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Web dev code screen -->
+                                <rect x="10" y="14" width="44" height="30" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <line x1="22" y1="44" x2="42" y2="44" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M26 44 L30 50 L34 50 L38 44" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                <line x1="18" y1="50" x2="46" y2="50" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <circle cx="15" cy="19" r="1.5" fill="url(#goldGrad)"/>
+                                <circle cx="20" cy="19" r="1.5" fill="url(#goldGrad)"/>
+                                <circle cx="25" cy="19" r="1.5" fill="url(#goldGrad)"/>
+                                <!-- </> -->
+                                <path d="M25 26 L20 30 L25 34" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M39 26 L44 30 L39 34" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <line x1="34" y1="25" x2="30" y2="35" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">WEB<br>DEVELOPMENT</h3>
+                        <p class="card-desc">Fast, responsive and modern websites built to perform.</p>
+                    </article>
+
+                    <!-- 03 -->
+                    <article class="service-card" data-reveal data-delay="2">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">03</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Phone + Heart bubble -->
+                                <rect x="18" y="10" width="24" height="44" rx="4" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <line x1="26" y1="14" x2="34" y2="14" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="30" cy="49" r="2" fill="url(#goldGrad)"/>
+                                <!-- Notification bubble -->
+                                <path d="M36 22 C44 22 48 27 48 32 C48 37 43 40 39 40 L36 44 L36 40 C32 40 28 37 28 32 C28 27 32 22 36 22 Z" fill="url(#goldGrad)"/>
+                                <path d="M36 34 C34 32 33 30.5 33 29.5 C33 28.5 33.8 28 34.8 28 C35.4 28 35.8 28.3 36 28.7 C36.2 28.3 36.6 28 37.2 28 C38.2 28 39 28.5 39 29.5 C39 30.5 38 32 36 34 Z" fill="#050505"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">SOCIAL MEDIA<br>POST</h3>
+                        <p class="card-desc">Engaging content that connects, communicates and converts.</p>
+                    </article>
+
+                    <!-- 04 -->
+                    <article class="service-card" data-reveal data-delay="3">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">04</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Banner stand -->
+                                <rect x="14" y="16" width="36" height="26" rx="2" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <line x1="10" y1="16" x2="54" y2="16" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="12" y1="42" x2="52" y2="42" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="32" y1="42" x2="32" y2="52" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <line x1="22" y1="52" x2="42" y2="52" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <!-- Mountains / image symbol -->
+                                <circle cx="24" cy="24" r="2.5" fill="url(#goldGrad)"/>
+                                <path d="M20 36 L28 28 L34 34 L40 26 L44 36 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">POSTER &<br>BANNERS</h3>
+                        <p class="card-desc">Eye-catching visuals that promote your brand with impact.</p>
+                    </article>
+
+                    <!-- 05 -->
+                    <article class="service-card" data-reveal data-delay="0">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">05</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Digital envelope -->
+                                <rect x="12" y="22" width="40" height="28" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <path d="M12 22 L32 38 L52 22" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+                                <!-- 8-point spark star emerging -->
+                                <path d="M32 8 L34 16 L42 14 L36 20 L40 28 L32 23 L24 28 L28 20 L22 14 L30 16 Z" fill="url(#goldGrad)"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">DIGITAL<br>INVITATION</h3>
+                        <p class="card-desc">Elegant e-invites for every occasion and celebration.</p>
+                    </article>
+
+                    <!-- 06 -->
+                    <article class="service-card" data-reveal data-delay="1">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">06</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Certificate -->
+                                <rect x="12" y="16" width="40" height="30" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <rect x="16" y="20" width="32" height="22" rx="1" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="3 2"/>
+                                <line x1="20" y1="26" x2="36" y2="26" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="20" y1="32" x2="32" y2="32" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                                <line x1="20" y1="36" x2="28" y2="36" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                                <!-- Seal badge -->
+                                <circle cx="40" cy="38" r="6" fill="#050505" stroke="url(#goldGrad)" stroke-width="2"/>
+                                <circle cx="40" cy="38" r="3" fill="url(#goldGrad)"/>
+                                <path d="M37 43 L36 52 L40 49 L44 52 L43 43" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">CERTIFICATE<br>DESIGN</h3>
+                        <p class="card-desc">Professional certificate designs that add value and recognition.</p>
+                    </article>
+
+                    <!-- 07 -->
+                    <article class="service-card" data-reveal data-delay="2">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">07</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Visiting cards stack -->
+                                <rect x="16" y="14" width="36" height="24" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.5"/>
+                                <rect x="12" y="22" width="38" height="26" rx="3" fill="#0a0a0a" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <!-- Avatar symbol -->
+                                <circle cx="22" cy="31" r="4" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+                                <path d="M16 42 C16 38 19 36 22 36 C25 36 28 38 28 42" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+                                <!-- Text lines -->
+                                <line x1="32" y1="30" x2="44" y2="30" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="32" y1="36" x2="42" y2="36" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                                <line x1="32" y1="41" x2="38" y2="41" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">VISITING<br>CARDS</h3>
+                        <p class="card-desc">Creative visiting cards that leave a lasting impression.</p>
+                    </article>
+
+                    <!-- 08 -->
+                    <article class="service-card" data-reveal data-delay="3">
+                        <div class="card-corner-notch"></div>
+                        <span class="card-num">08</span>
+                        <div class="card-icon-wrap">
+                            <div class="icon-flare"></div>
+                            <svg viewBox="0 0 64 64" class="service-svg" width="56" height="56">
+                                <!-- Landing page browser -->
+                                <rect x="10" y="16" width="44" height="34" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                                <line x1="10" y1="24" x2="54" y2="24" stroke="url(#goldGrad)" stroke-width="2"/>
+                                <circle cx="15" cy="20" r="1.5" fill="url(#goldGrad)"/>
+                                <circle cx="19" cy="20" r="1.5" fill="url(#goldGrad)"/>
+                                <circle cx="23" cy="20" r="1.5" fill="url(#goldGrad)"/>
+                                <!-- Layout blocks inside -->
+                                <rect x="15" y="28" width="18" height="10" rx="1" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+                                <path d="M15 28 L24 35 L33 28" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+                                <line x1="37" y1="30" x2="49" y2="30" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="37" y1="35" x2="46" y2="35" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                                <line x1="15" y1="43" x2="49" y2="43" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">LANDING<br>PAGES</h3>
+                        <p class="card-desc">High-converting landing pages that turn visitors into customers.</p>
+                    </article>
+                </div>
+
+                <!-- Why Choose Spark 9? -->
+                <div class="why-choose-section" data-reveal>
+                    <div class="why-header">
+                        <span class="star-spark">✦</span> WHY CHOOSE SPARK 9? <span class="star-spark">✦</span>
+                    </div>
+                    <h3 class="why-tagline">
+                        We don't just create, <em class="spark-accent">we spark</em> results.
+                    </h3>
+
+                    <div class="why-grid">
+                        <!-- Item 1 -->
+                        <div class="why-item">
+                            <div class="why-icon-circle">
+                                <svg viewBox="0 0 40 40" width="28" height="28">
+                                    <path d="M20 6 C14 6 10 10 10 16 C10 20 13 23 15 25 L15 29 C15 30 16 31 17 31 L23 31 C24 31 25 30 25 29 L25 25 C27 23 30 20 30 16 C30 10 26 6 20 6 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                    <line x1="17" y1="34" x2="23" y2="34" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M20 12 L20 18 M17 15 L23 15" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h4 class="why-title">CREATIVE THINKING</h4>
+                            <p class="why-desc">Fresh ideas that make you stand out.</p>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="why-item">
+                            <div class="why-icon-circle">
+                                <svg viewBox="0 0 40 40" width="28" height="28">
+                                    <circle cx="20" cy="20" r="6" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                    <path d="M20 8 L20 11 M20 29 L20 32 M8 20 L11 20 M29 20 L32 20 M11.5 11.5 L13.5 13.5 M26.5 26.5 L28.5 28.5 M11.5 28.5 L13.5 26.5 M26.5 13.5 L28.5 11.5" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h4 class="why-title">SMART SOLUTIONS</h4>
+                            <p class="why-desc">Strategic and effective solutions for your goals.</p>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="why-item">
+                            <div class="why-icon-circle">
+                                <svg viewBox="0 0 40 40" width="28" height="28">
+                                    <path d="M20 8 C26 8 30 12 30 20 L26 26 L20 24 L14 26 L10 20 C10 12 14 8 20 8 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linejoin="round"/>
+                                    <circle cx="20" cy="16" r="3" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                    <path d="M16 28 L20 34 L24 28" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h4 class="why-title">FAST DELIVERY</h4>
+                            <p class="why-desc">On-time delivery without compromising quality.</p>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="why-item">
+                            <div class="why-icon-circle">
+                                <svg viewBox="0 0 40 40" width="28" height="28">
+                                    <path d="M12 10 L28 10 L26 22 C26 26 23 28 20 28 C17 28 14 26 14 22 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                    <line x1="20" y1="28" x2="20" y2="34" stroke="url(#goldGrad)" stroke-width="2"/>
+                                    <line x1="14" y1="34" x2="26" y2="34" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 13 C8 13 8 19 12 19 M28 13 C32 13 32 19 28 19" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <h4 class="why-title">QUALITY RESULTS</h4>
+                            <p class="why-desc">We deliver excellence that makes an impact.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Banner -->
+                <div class="services-cta-banner" data-reveal>
+                    <div class="cta-banner-left">
+                        <img src="assets/spark logo clean.png" alt="" class="cta-spark-icon"/>
+                    </div>
+                    <div class="cta-banner-center">
+                        <span class="cta-top-text">Let's Create Something</span>
+                        <span class="cta-bottom-text">Amazing Together!</span>
+                    </div>
+                    <div class="cta-banner-right">
+                        <a href="https://wa.me/919685444556" target="_blank" rel="noopener noreferrer" class="btn-talk">
+                            <span>LET'S TALK</span>
+                            <span class="btn-arrow-circle">›</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT / PHILOSOPHY SECTION ===== -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-left" data-reveal>
+                        <h2 class="about-headline">Design will be<br>commoditised.<br><span class="text-gold">Creativity</span> will endure.</h2>
+                    </div>
+                    <div class="about-right" data-reveal data-delay="1">
+                        <p class="about-text">
+                            We are a collective of designers, developers, and strategists who believe 
+                            in the transformative power of exceptional digital craft. Every project is an 
+                            opportunity to push boundaries and create something that has never existed before.
+                        </p>
+                        <p class="about-text">
+                            At SPARK-9, we don't follow trends — we set them. Our work lives at the 
+                            intersection of art and technology, where bold ideas meet flawless execution.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Delivered</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label">Client Satisfaction</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">∞</span>
+                                <span class="stat-label">Creative Ambition</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SPARK STORY IN NUMBERS ===== -->
+        <section id="numbers" class="numbers-section">
+            <div class="numbers-bg-glow"></div>
+            <div class="section-container">
+                <!-- Header matching reference -->
+                <div class="numbers-header" data-reveal>
+                    <div class="numbers-eyebrow">
+                        <span class="eyebrow-spark">✦</span> OUR IMPACT <span class="eyebrow-spark">✦</span>
+                    </div>
+                    <h2 class="numbers-title">
+                        Spark Story <span class="title-italic">in Numbers</span>
+                    </h2>
+                    <div class="numbers-header-star">✦</div>
+                    <p class="numbers-subtitle">
+                        Every project we deliver, every brand we build,<br>adds to the impact we create together.
+                    </p>
+                </div>
+
+                <!-- 3 Cards Grid -->
+                <div class="numbers-grid">
+                    <!-- Card 1 -->
+                    <div class="numbers-card" data-reveal data-delay="0">
+                        <div class="n-card-glow"></div>
+                        <div class="n-icon-circle">
+                            <!-- Bar chart growth SVG -->
+                            <svg viewBox="0 0 48 48" width="28" height="28" class="n-svg">
+                                <defs>
+                                    <linearGradient id="nGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FFDF73"/><stop offset="100%" stop-color="#D4A853"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="8" y="26" width="6" height="14" rx="1" fill="none" stroke="url(#nGold)" stroke-width="2"/>
+                                <rect x="18" y="18" width="6" height="22" rx="1" fill="none" stroke="url(#nGold)" stroke-width="2"/>
+                                <rect x="28" y="22" width="6" height="18" rx="1" fill="none" stroke="url(#nGold)" stroke-width="2"/>
+                                <path d="M12 16 L24 8 L32 14 L40 6" fill="none" stroke="url(#nGold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M34 6 L40 6 L40 12" fill="none" stroke="url(#nGold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="n-number-wrap">
+                            <span class="n-num" data-count-to="170">0</span><span class="n-plus">+</span>
+                        </div>
+                        <div class="n-divider">
+                            <span class="n-div-line"></span><span class="n-div-star">✦</span><span class="n-div-line"></span>
+                        </div>
+                        <h3 class="n-label">ENGAGEMENT RATE</h3>
+                        <p class="n-desc">Our strategies don't just reach people – they engage, connect and create real impact.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="numbers-card" data-reveal data-delay="1">
+                        <div class="n-card-glow"></div>
+                        <div class="n-icon-circle">
+                            <!-- Rocket SVG -->
+                            <svg viewBox="0 0 48 48" width="28" height="28" class="n-svg">
+                                <path d="M24 6 C32 6 38 12 38 22 L34 30 L24 26 L14 30 L10 22 C10 12 16 6 24 6 Z" fill="none" stroke="url(#nGold)" stroke-width="2" stroke-linejoin="round"/>
+                                <circle cx="24" cy="18" r="4" fill="none" stroke="url(#nGold)" stroke-width="2"/>
+                                <path d="M18 32 L24 42 L30 32" fill="none" stroke="url(#nGold)" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M10 22 L6 28 L14 28" fill="none" stroke="url(#nGold)" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M38 22 L42 28 L34 28" fill="none" stroke="url(#nGold)" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="n-number-wrap">
+                            <span class="n-num" data-count-to="10">0</span><span class="n-plus">+</span>
+                        </div>
+                        <div class="n-divider">
+                            <span class="n-div-line"></span><span class="n-div-star">✦</span><span class="n-div-line"></span>
+                        </div>
+                        <h3 class="n-label">DELIVERED</h3>
+                        <p class="n-desc">Successful projects delivered across industries with creativity, precision and passion.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="numbers-card" data-reveal data-delay="2">
+                        <div class="n-card-glow"></div>
+                        <div class="n-icon-circle">
+                            <!-- Team Avatars SVG -->
+                            <svg viewBox="0 0 48 48" width="28" height="28" class="n-svg">
+                                <circle cx="24" cy="16" r="5" fill="none" stroke="url(#nGold)" stroke-width="2"/>
+                                <path d="M16 30 C16 25 19 23 24 23 C29 23 32 25 32 30" fill="none" stroke="url(#nGold)" stroke-width="2"/>
+                                <circle cx="12" cy="20" r="4" fill="none" stroke="url(#nGold)" stroke-width="1.8"/>
+                                <path d="M6 32 C6 28 8.5 26.5 12 26.5" fill="none" stroke="url(#nGold)" stroke-width="1.8"/>
+                                <circle cx="36" cy="20" r="4" fill="none" stroke="url(#nGold)" stroke-width="1.8"/>
+                                <path d="M42 32 C42 28 39.5 26.5 36 26.5" fill="none" stroke="url(#nGold)" stroke-width="1.8"/>
+                            </svg>
+                        </div>
+                        <div class="n-number-wrap">
+                            <span class="n-num" data-count-to="9">0</span><span class="n-plus">+</span>
+                        </div>
+                        <div class="n-divider">
+                            <span class="n-div-line"></span><span class="n-div-star">✦</span><span class="n-div-line"></span>
+                        </div>
+                        <h3 class="n-label">TEAM MEMBER</h3>
+                        <p class="n-desc">A talented team of thinkers, designers and developers driving excellence every day.</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Tagline matching reference -->
+                <div class="numbers-bottom-tagline" data-reveal>
+                    <p class="tagline-top">Different minds. Unified passion. Real results.</p>
+                    <p class="tagline-script">That's <span class="script-gold">Spark 9</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WORK / PORTFOLIO SECTION ===== -->
+        <section id="work" class="portfolio-section">
+            <div class="section-container">
+                <!-- Header -->
+                <div class="portfolio-header" data-reveal>
+                    <div class="portfolio-eyebrow">
+                        <span class="star-spark">✦</span> OUR WORK <span class="star-spark">✦</span>
+                    </div>
+                    <h2 class="portfolio-title">
+                        Work That Creates<br>
+                        <span>Impact. Growth. Results.</span>
+                    </h2>
+                    <p class="portfolio-subtitle">
+                        Every project reflects our commitment to creativity, strategy, and execution. Explore a selection of our work across branding, social media, websites, UI/UX, video editing, and digital marketing.
+                    </p>
+                </div>
+
+                <!-- Grid -->
+                <div class="portfolio-grid">
+                    <!-- Project 1: Kiyan's Birthday -->
+                    <article class="portfolio-card" data-reveal data-delay="0" data-images="assets/work_section/KIYAN’S 5th BIRTHDAY.png">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/work_section/KIYAN’S 5th BIRTHDAY.png" alt="Kiyan's Birthday" class="portfolio-img" loading="lazy" />
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Social Media Design</span>
+                            <h3 class="portfolio-project-title">Kiyan's Birthday</h3>
+                            <span class="portfolio-arrow-btn">
+                                <span>View Project</span>
+                                <span class="portfolio-arrow">→</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Swadisht Food Co. -->
+                    <article class="portfolio-card" data-reveal data-delay="1" data-images="assets/work_section/Swadisht.png,assets/work_section/swadistham.jpeg">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/work_section/Swadisht.png" alt="Swadisht Food Co." class="portfolio-img" loading="lazy" />
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Brand Identity</span>
+                            <h3 class="portfolio-project-title">Swadisht Food Co.</h3>
+                            <span class="portfolio-arrow-btn">
+                                <span>View Project</span>
+                                <span class="portfolio-arrow">→</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Business Card Design -->
+                    <article class="portfolio-card" data-reveal data-delay="2" data-images="assets/work_section/florist.jpeg,assets/work_section/florist_back.jpeg">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/work_section/florist.jpeg" alt="Business Card Design" class="portfolio-img" loading="lazy" />
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Business Card Design</span>
+                            <h3 class="portfolio-project-title">Business Card Design</h3>
+                            <span class="portfolio-arrow-btn">
+                                <span>View Project</span>
+                                <span class="portfolio-arrow">→</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Pizza Poster Collection -->
+                    <article class="portfolio-card" data-reveal data-delay="0" data-images="assets/work_section/pizza.jpeg,assets/work_section/pizza2.png,assets/work_section/pizza3.png">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/work_section/pizza.jpeg" alt="Pizza Poster Collection" class="portfolio-img" loading="lazy" />
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Graphic Design</span>
+                            <h3 class="portfolio-project-title">Pizza Poster Collection</h3>
+                            <span class="portfolio-arrow-btn">
+                                <span>View Project</span>
+                                <span class="portfolio-arrow">→</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Luxury Wedding Invitation -->
+                    <article class="portfolio-card" data-reveal data-delay="1" data-images="assets/work_section/final Wedding Invitation Card.png,assets/work_section/invitation.png,assets/work_section/invitation2.png">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/work_section/final Wedding Invitation Card.png" alt="Luxury Wedding Invitation" class="portfolio-img" loading="lazy" />
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Invitation Design</span>
+                            <h3 class="portfolio-project-title">Luxury Wedding Invitation</h3>
+                            <span class="portfolio-arrow-btn">
+                                <span>View Project</span>
+                                <span class="portfolio-arrow">→</span>
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: SPARK-9 Web Design Showcase -->
+                    <article class="portfolio-card" data-reveal data-delay="2" data-images="assets/work_section/website_mockup.png">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/work_section/website_mockup.png" alt="SPARK-9 Web Design Showcase" class="portfolio-img" loading="lazy" />
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Website Development</span>
+                            <h3 class="portfolio-project-title">SPARK-9 Web Design Showcase</h3>
+                            <span class="portfolio-arrow-btn">
+                                <span>View Project</span>
+                                <span class="portfolio-arrow">→</span>
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TEAM SECTION ===== -->
+        <section id="team" class="team-section-new">
+            <div class="team-bg-glow"></div>
+            <div class="section-container">
+                <!-- Header matching reference image & user prompt -->
+                <div class="team-header-new" data-reveal>
+                    <div class="team-eyebrow">
+                        <span>✦ MEET THE MINDS BEHIND SPARK ✦</span>
+                    </div>
+                    <h2 class="team-title-new">Meet The Minds Behind <span class="title-italic-spark">SPARK 9</span></h2>
+                    <p class="team-subtitle-new">A team of creators, designers, developers and strategists building impactful digital experiences.</p>
+                </div>
+
+                <!-- 8 Team Cards Grid (4 per row desktop, 2 tablet, 1 mobile) -->
+                <div class="team-grid-new">
+                    <!-- 1. Priyansh Laad -->
+                    <div class="team-card-new" data-reveal data-delay="0">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/priyansh formal 2png.png" alt="Priyansh Laad" onerror="this.onerror=null; this.src='assets/spark logo clean.png';">
+                        </div>
+                        <h3 class="t-name">Priyansh Laad</h3>
+                        <span class="t-role">Technical Operations</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Leads custom website development, digital solutions, technical systems architecture, and cross-team execution to deliver seamless platform performance.</p>
+                    </div>
+
+                    <!-- 2. Pragya -->
+                    <div class="team-card-new" data-reveal data-delay="1">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/pragya 2.png" alt="Pragya" onerror="this.onerror=null; this.src='assets/spark logo clean.png';" style="width: 180%; height: 180%; object-position: center 42%; margin: -40% 0 0 -40%;">
+                        </div>
+                        <h3 class="t-name">Pragya</h3>
+                        <span class="t-role">Creative Operations</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Drives creative operations and project direction, aligning brand visuals, design quality standards, and client relations for impactful results.</p>
+                    </div>
+
+                    <!-- 3. Arpit Sihare -->
+                    <div class="team-card-new" data-reveal data-delay="2">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/arpit photo png.png" alt="Arpit Sihare" onerror="this.onerror=null; this.src='assets/spark logo clean.png';">
+                        </div>
+                        <h3 class="t-name">Arpit Sihare</h3>
+                        <span class="t-role">Social Media Manager</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Manages visual content planning, social media campaigns, brand channels growth, and community engagement to expand target audience reach.</p>
+                    </div>
+
+                    <!-- 4. Pragati -->
+                    <div class="team-card-new" data-reveal data-delay="3">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/pragati.png" alt="Pragati" onerror="this.onerror=null; this.src='assets/spark logo clean.png';">
+                        </div>
+                        <h3 class="t-name">Pragati</h3>
+                        <span class="t-role">Web Developer & Digital Solution Specialist</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Builds modern, responsive websites and scalable digital solutions, combining clean code architecture with creative web interface implementation.</p>
+                    </div>
+
+                    <!-- 5. Kratika -->
+                    <div class="team-card-new" data-reveal data-delay="0">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/kratika png .png" alt="Kratika" onerror="this.onerror=null; this.src='assets/spark logo clean.png';" style="width: 150%; height: 150%; object-position: center 28%; margin: -25% 0 0 -25%;">
+                        </div>
+                        <h3 class="t-name">Kratika</h3>
+                        <span class="t-role">Client Relations & Branding Executive</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Oversees client relations, outreach strategies, brand positioning, and project management to ensure successful campaign alignment and coordination.</p>
+                    </div>
+
+                    <!-- 6. Sakshi -->
+                    <div class="team-card-new" data-reveal data-delay="1">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/Sakshipng.png" alt="Sakshi" onerror="this.onerror=null; this.src='assets/spark logo clean.png';">
+                        </div>
+                        <h3 class="t-name">Sakshi</h3>
+                        <span class="t-role">Creative Video Designer</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Produces high-quality motion design, marketing videos, visual media stories, and creative multimedia assets to elevate brand storytelling.</p>
+                    </div>
+
+                    <!-- 7. Shantanu -->
+                    <div class="team-card-new" data-reveal data-delay="2">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/shantnau photo png.png" alt="Shantanu" onerror="this.onerror=null; this.src='assets/spark logo clean.png';">
+                        </div>
+                        <h3 class="t-name">Shantanu</h3>
+                        <span class="t-role">Graphic Designer</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Creates professional identity branding, print layouts, digital graphic assets, and marketing collateral tailored to modern product guidelines.</p>
+                    </div>
+
+                    <!-- 8. Arpan -->
+                    <div class="team-card-new" data-reveal data-delay="3">
+                        <div class="t-card-glow"></div>
+                        <div class="t-img-circle">
+                            <img src="assets/arpan soni.png" alt="Arpan" onerror="this.onerror=null; this.src='assets/spark logo clean.png';">
+                        </div>
+                        <h3 class="t-name">Arpan</h3>
+                        <span class="t-role">Social Media Strategist</span>
+                        <div class="t-divider">
+                            <span class="t-div-line"></span>
+                            <span class="t-div-star">✦</span>
+                            <span class="t-div-line"></span>
+                        </div>
+                        <p class="t-desc">Formulates datacentric social media strategy, performance growth models, audience demographics planning, and promotional copy execution.</p>
+                    </div>
+                </div>
+
+                <!-- Bottom SPARK 9 Signature -->
+                <div class="team-signature-new" data-reveal>
+                    <p class="sig-text">
+                        <span class="sig-star">✦</span> Different minds. <span class="sig-highlight">One vision.</span> Limitless creativity. <span class="sig-star">✦</span>
+                    </p>
+                    <div class="sig-logo-wrap">
+                        <img src="assets/spark logo clean.png" alt="SPARK 9" class="sig-logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="contact-inner" data-reveal>
+                    <h2 class="contact-headline">Let's create something<br><span class="text-gold">extraordinary</span></h2>
+                    <p class="contact-text">Ready to transform your vision into reality? Let's talk.</p>
+                    <a href="https://wa.me/919685444556" target="_blank" rel="noopener noreferrer" class="btn-primary btn-large" id="btn-contact">
+                        <span>Start a Project</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== NEW PREMIUM FOOTER ===== -->
+        <footer id="spark-footer" class="spark-footer-new" data-reveal>
+            <!-- Canvas for Animated Particles -->
+            <canvas id="footer-particles" class="footer-particles-canvas"></canvas>
+            
+            <!-- Soft Golden Radial Glow & Moving Gradient Background Overlay -->
+            <div class="footer-glow-bg"></div>
+            <div class="footer-gradient-overlay"></div>
+            <div class="footer-noise-overlay"></div>
+
+            <div class="footer-container">
+                <!-- Main 4-Column Grid -->
+                <div class="footer-main-grid">
+                    <!-- COLUMN 1 – BRAND -->
+                    <div class="footer-column footer-brand-col">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">✦</div>
+                            <span class="footer-logo-text">SPARK-9 <span class="footer-logo-sub">STUDIOS</span></span>
+                        </div>
+                        <p class="footer-description">
+                            We create digital experiences that connect brands with people and turn ideas into impact.
+                        </p>
+                        
+                        <!-- Animated Rocket Illustration -->
+                        <div class="footer-rocket-art">
+                            <svg class="footer-rocket-svg" viewBox="0 0 200 120" fill="none">
+                                <!-- Twinkling Stars -->
+                                <circle class="twinkle-star star-t1" cx="30" cy="20" r="1.5" fill="#D9A441" />
+                                <circle class="twinkle-star star-t2" cx="170" cy="15" r="2" fill="#D9A441" />
+                                <circle class="twinkle-star star-t3" cx="140" cy="75" r="1.2" fill="#FFFFFF" />
+                                <circle class="twinkle-star star-t4" cx="70" cy="10" r="1.5" fill="#FFFFFF" />
+                                <polygon class="twinkle-star star-t5" points="20,70 22,72 20,74 18,72" fill="#D9A441" />
+                                <polygon class="twinkle-star star-t6" points="180,45 182,47 180,49 178,47" fill="#D9A441" />
+                                
+                                <!-- Curved Dotted Trail -->
+                                <path class="rocket-trail" d="M35,90 Q75,75 115,50" stroke="rgba(217,164,65,0.3)" stroke-dasharray="4 4" stroke-width="1.5" fill="none"/>
+                                
+                                <!-- Floating Rocket Element -->
+                                <g class="rocket-float-group">
+                                    <!-- Exhaust glow -->
+                                    <ellipse class="rocket-exhaust-glow" cx="38" cy="92" rx="18" ry="8" fill="rgba(217,164,65,0.2)"/>
+                                    <!-- Flame -->
+                                    <path class="rocket-flame" d="M47,82 L35,92 L43,78 Z" fill="#D9A441"/>
+                                    <!-- Rocket body -->
+                                    <g transform="rotate(-32 50 72)">
+                                        <path d="M43,65 L57,65 L50,49 Z" fill="#FFFFFF"/>
+                                        <rect x="43" y="65" width="14" height="18" fill="#FFFFFF"/>
+                                        <path d="M40,83 L43,65 L43,83 Z" fill="#D9A441"/>
+                                        <path d="M60,83 L57,65 L57,83 Z" fill="#D9A441"/>
+                                        <circle cx="50" cy="72" r="3" fill="#D9A441"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- COLUMN 2 – QUICK LINKS -->
+                    <div class="footer-column footer-links-col">
+                        <h4 class="footer-col-title">QUICK LINKS</h4>
+                        <ul class="footer-links-list">
+                            <li><a href="#hero" class="footer-item-link"><span class="link-chevron">›</span> Home</a></li>
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> Services</a></li>
+                            <li><a href="#about" class="footer-item-link"><span class="link-chevron">›</span> About Us</a></li>
+                            <li><a href="#work" class="footer-item-link"><span class="link-chevron">›</span> Our Work</a></li>
+                            <li><a href="#team" class="footer-item-link"><span class="link-chevron">›</span> Team</a></li>
+                            <li><a href="#contact" class="footer-item-link"><span class="link-chevron">›</span> Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN 3 – SERVICES -->
+                    <div class="footer-column footer-links-col">
+                        <h4 class="footer-col-title">SERVICES</h4>
+                        <ul class="footer-links-list">
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> Website Design</a></li>
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> Website Development</a></li>
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> UI/UX Design</a></li>
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> Social Media Marketing</a></li>
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> Branding &amp; Identity</a></li>
+                            <li><a href="#services" class="footer-item-link"><span class="link-chevron">›</span> Digital Solutions</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN 4 – GET IN TOUCH -->
+                    <div class="footer-column footer-contact-col">
+                        <h4 class="footer-col-title">GET IN TOUCH</h4>
+                        <div class="footer-contact-items">
+                            <a href="mailto:sparkteam04@gmail.com" class="footer-contact-row">
+                                <div class="footer-contact-icon">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                </div>
+                                <div class="footer-contact-info">
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-val">sparkteam04@gmail.com</span>
+                                </div>
+                            </a>
+                            <a href="https://instagram.com/spark_9.studios.tech" target="_blank" rel="noopener noreferrer" class="footer-contact-row">
+                                <div class="footer-contact-icon">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                                </div>
+                                <div class="footer-contact-info">
+                                    <span class="contact-label">Instagram</span>
+                                    <span class="contact-val">spark_9.studios.tech</span>
+                                </div>
+                            </a>
+                            <a href="tel:+919685444556" class="footer-contact-row">
+                                <div class="footer-contact-icon">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.97.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.84.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div class="footer-contact-info">
+                                    <span class="contact-label">Phone</span>
+                                    <span class="contact-val">+91 96854 44556</span>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/919685444556" target="_blank" rel="noopener noreferrer" class="footer-contact-row">
+                                <div class="footer-contact-icon">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202 0 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005 0-3.973-.502-5.724-1.455L0 24z"/></svg>
+                                </div>
+                                <div class="footer-contact-info">
+                                    <span class="contact-label">WhatsApp</span>
+                                    <span class="contact-val">+91 96854 44556</span>
+                                </div>
+                            </a>
+                        </div>
+                        
+                        <!-- Premium WhatsApp CTA Button -->
+                        <a href="https://wa.me/919685444556" target="_blank" rel="noopener noreferrer" class="footer-whatsapp-btn">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="wa-btn-icon"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202 0 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005 0-3.973-.502-5.724-1.455L0 24z"/></svg>
+                            <span>Chat with us</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ══════ BOTTOM BAR (premium rounded glass container) ══════ -->
+                <div class="footer-glass-bar">
+                    <!-- Left Side: Made with SPARK -->
+                    <div class="glass-bar-left">
+                        <span class="made-heart">❤️</span>
+                        <div class="made-text">
+                            <span class="made-label">Made with</span>
+                            <span class="made-brand">SPARK <span class="made-sparkle">✨</span></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Center Statement -->
+                    <div class="glass-bar-center">
+                        <p class="footer-statement">
+                            Passionate about creativity. Driven by results.<br>Let's build something impactful together.
+                        </p>
+                    </div>
+                    
+                    <!-- Right Side: Social Icons -->
+                    <div class="glass-bar-right">
+                        <a href="https://wa.me/919685444556" target="_blank" rel="noopener noreferrer" class="glass-social-link" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202 0 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005 0-3.973-.502-5.724-1.455L0 24z"/></svg>
+                        </a>
+                        <a href="tel:+919685444556" class="glass-social-link" aria-label="Phone">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.97.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.84.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/spark_9.studios.tech" target="_blank" rel="noopener noreferrer" class="glass-social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="mailto:sparkteam04@gmail.com" class="glass-social-link" aria-label="Email">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ══════ COPYRIGHT / LEGAL STRIP ══════ -->
+                <div class="footer-legal-strip">
+                    <div class="legal-left">
+                        © 2026 <span class="legal-gold">Spark 9 Studios &amp; Technology</span>. All Rights Reserved.
+                    </div>
+                    <div class="legal-right">
+                        <a href="#" class="legal-link">Privacy Policy</a>
+                        <span class="legal-divider">|</span>
+                        <a href="#" class="legal-link">Terms &amp; Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    </div>
+
+    <!-- ==================== PORTFOLIO LIGHTBOX ==================== -->
+    <div id="portfolio-lightbox" class="portfolio-lightbox" role="dialog" aria-modal="true" aria-label="Project Gallery">
+        <button class="lightbox-close" aria-label="Close gallery">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Full size project image" />
+        </div>
+        <div class="lightbox-dots"></div>
+    </div>
+
+    <!-- ==================== TRANSITION OVERLAY ==================== -->
+    <div id="transition-overlay" class="transition-overlay"></div>
+
+    <!-- Scripts -->
+    <script src="intro.js"></script>
+    <script src="particles.js"></script>
+    <script src="animations.js"></script>
+    <script src="team.js"></script>
+    <script src="numbers.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
